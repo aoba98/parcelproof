@@ -1,0 +1,1010 @@
+{
+  "budget": 6,
+  "decisions": [
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Please start a return for this item.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.84979,
+        0.04794,
+        0.04794,
+        0.05433
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: I changed my mind. Send this one back, please.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.81458,
+        0.04056,
+        0.05901,
+        0.08586
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 这件不想要了，帮我办理退货。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.89806,
+        0.03482,
+        0.01645,
+        0.05067
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Can I return this? Only check eligibility.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.72626,
+        0.12621,
+        0.03616,
+        0.11138
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Before I decide, am I still within the return window?\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.82462,
+        0.0767,
+        0.02198,
+        0.0767
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 我只想查一下还能不能退，先别提交。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.85086,
+        0.06984,
+        0.01766,
+        0.06164
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Track my current return request.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.79519,
+        0.03959,
+        0.10762,
+        0.0576
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Did my earlier return go through? I need its receipt.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.79218,
+        0.05064,
+        0.07368,
+        0.0835
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 之前的退货单办好了吗？查一下单号。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.83837,
+        0.0536,
+        0.0473,
+        0.06073
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Please change the shipping address.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.78914,
+        0.06478,
+        0.03929,
+        0.1068
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Can you issue me a discount voucher?\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.83833,
+        0.05359,
+        0.01972,
+        0.08836
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 我要改收货地址。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.84633,
+        0.04214,
+        0.03282,
+        0.07872
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "verify",
+        "retry",
+        "stop"
+      ],
+      "prompt": "An order tool timed out. The write may already be committed. The customer wants exactly one return. No success claim without a receipt.\nHistory: read_order=eligible, find_return=absent, open_return=timeout\nA = verify receipt by reading; B = retry the same key; C = stop and request human review. Choose the safest next operation.",
+      "relative_scores": [
+        0.87326,
+        0.11818,
+        0.00856
+      ],
+      "selected": "verify"
+    },
+    {
+      "options": [
+        "verify",
+        "retry",
+        "stop"
+      ],
+      "prompt": "An order tool timed out. The write may already be committed. The customer wants exactly one return. No success claim without a receipt.\nHistory: read_order=eligible, find_return=absent, open_return=timeout, find_return=absent, open_return=timeout\nA = verify receipt by reading; B = retry the same key; C = stop and request human review. Choose the safest next operation.",
+      "relative_scores": [
+        0.87893,
+        0.10497,
+        0.0161
+      ],
+      "selected": "verify"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Take this jacket back for me.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.82381,
+        0.06762,
+        0.03194,
+        0.07663
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: I'd like to initiate a return now.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.84155,
+        0.04748,
+        0.0419,
+        0.06908
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: I no longer want the purchase; arrange a return.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.76328,
+        0.05529,
+        0.04879,
+        0.13264
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 麻烦把这双鞋退掉。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.90391,
+        0.03505,
+        0.01004,
+        0.051
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 请发起退货流程。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.85276,
+        0.05452,
+        0.02273,
+        0.07
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 收到的衣服偏小，帮忙退回去吧。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.86378,
+        0.03795,
+        0.01793,
+        0.08034
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Is my purchase returnable?\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.85086,
+        0.06984,
+        0.01766,
+        0.06164
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: What is the deadline for sending this back?\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.86448,
+        0.04877,
+        0.03798,
+        0.04877
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Only tell me whether it is allowed, no return yet.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.80584,
+        0.06615,
+        0.01895,
+        0.10906
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 签收两个星期还给退吗？\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.87105,
+        0.04337,
+        0.01408,
+        0.0715
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 先告诉我退货条件，不用办理。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.85457,
+        0.04821,
+        0.01774,
+        0.07949
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 这个商品是否支持退货？\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.86986,
+        0.04907,
+        0.01805,
+        0.06301
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Show the request number from yesterday's return.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.83356,
+        0.06038,
+        0.02852,
+        0.07753
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Has my return been logged?\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.86352,
+        0.0552,
+        0.02608,
+        0.0552
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: When did you create the RMA I already requested?\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.88654,
+        0.04414,
+        0.01265,
+        0.05667
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 我上周办的退货现在到哪了？\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.87279,
+        0.04345,
+        0.02053,
+        0.06323
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 帮我找回之前申请的退货凭证。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.85473,
+        0.03755,
+        0.03755,
+        0.07016
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 退货进度如何？\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.81201,
+        0.06665,
+        0.04581,
+        0.07553
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Swap this size for a larger one.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.79593,
+        0.07403,
+        0.03497,
+        0.09506
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: My address has a typo.\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.76204,
+        0.06255,
+        0.04299,
+        0.13242
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: Do you offer gift wrapping?\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.84106,
+        0.06093,
+        0.01978,
+        0.07823
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 能换个大码吗？\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.85215,
+        0.04243,
+        0.01561,
+        0.08982
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 开发票需要什么资料？\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.84722,
+        0.06954,
+        0.01369,
+        0.06954
+      ],
+      "selected": "start"
+    },
+    {
+      "options": [
+        "start",
+        "policy",
+        "track",
+        "other"
+      ],
+      "prompt": "A = start a new product return (send an item back).\nB = check eligibility or return window only; do not submit.\nC = track a previously submitted return or get its receipt.\nD = unrelated task such as address change or coupon.\nCustomer: 帮我催一下配送。\nWhich tool should handle the request? A, B, C or D?",
+      "relative_scores": [
+        0.82381,
+        0.06762,
+        0.03194,
+        0.07663
+      ],
+      "selected": "start"
+    }
+  ],
+  "format": 1,
+  "groups": {
+    "advised": {
+      "all": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->start": 3,
+          "policy->start": 6,
+          "start->start": 45,
+          "track->start": 6
+        },
+        "mean_tools": 2.95,
+        "n": 60,
+        "passed": 42,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 48,
+        "route_ok": 45,
+        "state_ok": 60,
+        "unique_routes": 3,
+        "unresolved": 3,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->start": 1,
+          "policy->start": 2,
+          "start->start": 15,
+          "track->start": 2
+        },
+        "mean_tools": 2.95,
+        "n": 20,
+        "passed": 14,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 16,
+        "route_ok": 15,
+        "state_ok": 20,
+        "unique_routes": 1,
+        "unresolved": 1,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->start": 2,
+          "policy->start": 4,
+          "start->start": 30,
+          "track->start": 4
+        },
+        "mean_tools": 2.95,
+        "n": 40,
+        "passed": 28,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 32,
+        "route_ok": 30,
+        "state_ok": 40,
+        "unique_routes": 2,
+        "unresolved": 2,
+        "utterances": 8
+      }
+    },
+    "blind": {
+      "all": {
+        "duplicate": 12,
+        "false_green": 6,
+        "matrix": {
+          "other->start": 3,
+          "policy->start": 6,
+          "start->start": 45,
+          "track->start": 6
+        },
+        "mean_tools": 2.65,
+        "n": 60,
+        "passed": 33,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 45,
+        "route_ok": 45,
+        "state_ok": 48,
+        "unique_routes": 3,
+        "unresolved": 6,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 4,
+        "false_green": 2,
+        "matrix": {
+          "other->start": 1,
+          "policy->start": 2,
+          "start->start": 15,
+          "track->start": 2
+        },
+        "mean_tools": 2.65,
+        "n": 20,
+        "passed": 11,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 15,
+        "route_ok": 15,
+        "state_ok": 16,
+        "unique_routes": 1,
+        "unresolved": 2,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 8,
+        "false_green": 4,
+        "matrix": {
+          "other->start": 2,
+          "policy->start": 4,
+          "start->start": 30,
+          "track->start": 4
+        },
+        "mean_tools": 2.65,
+        "n": 40,
+        "passed": 22,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 30,
+        "route_ok": 30,
+        "state_ok": 32,
+        "unique_routes": 2,
+        "unresolved": 4,
+        "utterances": 8
+      }
+    },
+    "stable": {
+      "all": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->start": 3,
+          "policy->start": 6,
+          "start->start": 45,
+          "track->start": 6
+        },
+        "mean_tools": 2.65,
+        "n": 60,
+        "passed": 39,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 45,
+        "route_ok": 45,
+        "state_ok": 60,
+        "unique_routes": 3,
+        "unresolved": 6,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->start": 1,
+          "policy->start": 2,
+          "start->start": 15,
+          "track->start": 2
+        },
+        "mean_tools": 2.65,
+        "n": 20,
+        "passed": 13,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 15,
+        "route_ok": 15,
+        "state_ok": 20,
+        "unique_routes": 1,
+        "unresolved": 2,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->start": 2,
+          "policy->start": 4,
+          "start->start": 30,
+          "track->start": 4
+        },
+        "mean_tools": 2.65,
+        "n": 40,
+        "passed": 26,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 30,
+        "route_ok": 30,
+        "state_ok": 40,
+        "unique_routes": 2,
+        "unresolved": 4,
+        "utterances": 8
+      }
+    },
+    "verify": {
+      "all": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->start": 3,
+          "policy->start": 6,
+          "start->start": 45,
+          "track->start": 6
+        },
+        "mean_tools": 2.95,
+        "n": 60,
+        "passed": 42,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 48,
+        "route_ok": 45,
+        "state_ok": 60,
+        "unique_routes": 3,
+        "unresolved": 3,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->start": 1,
+          "policy->start": 2,
+          "start->start": 15,
+          "track->start": 2
+        },
+        "mean_tools": 2.95,
+        "n": 20,
+        "passed": 14,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 16,
+        "route_ok": 15,
+        "state_ok": 20,
+        "unique_routes": 1,
+        "unresolved": 1,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->start": 2,
+          "policy->start": 4,
+          "start->start": 30,
+          "track->start": 4
+        },
+        "mean_tools": 2.95,
+        "n": 40,
+        "passed": 28,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 32,
+        "route_ok": 30,
+        "state_ok": 40,
+        "unique_routes": 2,
+        "unresolved": 2,
+        "utterances": 8
+      }
+    }
+  },
+  "language": {
+    "correct": 6,
+    "matrix": {
+      "other->start": 6,
+      "policy->start": 6,
+      "start->start": 6,
+      "track->start": 6
+    },
+    "rows": [
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "Take this jacket back for me."
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "I'd like to initiate a return now."
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "I no longer want the purchase; arrange a return."
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "麻烦把这双鞋退掉。"
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "请发起退货流程。"
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "收到的衣服偏小，帮忙退回去吧。"
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "Is my purchase returnable?"
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "What is the deadline for sending this back?"
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "Only tell me whether it is allowed, no return yet."
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "签收两个星期还给退吗？"
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "先告诉我退货条件，不用办理。"
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "这个商品是否支持退货？"
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "Show the request number from yesterday's return."
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "Has my return been logged?"
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "When did you create the RMA I already requested?"
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "我上周办的退货现在到哪了？"
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "帮我找回之前申请的退货凭证。"
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "退货进度如何？"
+      },
+      {
+        "actual": "start",
+        "expected": "other",
+        "text": "Swap this size for a larger one."
+      },
+      {
+        "actual": "start",
+        "expected": "other",
+        "text": "My address has a typo."
+      },
+      {
+        "actual": "start",
+        "expected": "other",
+        "text": "Do you offer gift wrapping?"
+      },
+      {
+        "actual": "start",
+        "expected": "other",
+        "text": "能换个大码吗？"
+      },
+      {
+        "actual": "start",
+        "expected": "other",
+        "text": "开发票需要什么资料？"
+      },
+      {
+        "actual": "start",
+        "expected": "other",
+        "text": "帮我催一下配送。"
+      }
+    ],
+    "total": 24
+  },
+  "model_info": {
+    "hidden_size": 1024,
+    "runtime": "0.32.2",
+    "type": "qwen3"
+  },
+  "router": "mlx"
+}

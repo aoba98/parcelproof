@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ParcelProof · 售后 Agent 实验台</title>
+<style>
+:root{--ink:#142e39;--muted:#4e6770;--line:#d5dfdd;--green:#036e58;--red:#b03d28;--bg:#f2f5f2}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,"PingFang SC",sans-serif}
+header{border-bottom:1px solid var(--line);background:#fff} .bar,main{max-width:1260px;margin:auto;padding:0 4%}
+.bar,.row,.tools,.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.bar{min-height:64px}.brand{display:flex;align-items:center;gap:10px;font-size:20px;letter-spacing:-.5px}
+.logo{background:var(--ink);color:white;padding:6px;border-radius:9px;width:34px;height:34px}
+small,.hint{color:var(--muted);font-size:13px}code,.mono,.tag,.label,.n{font:13px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace}
+.tag{background:#eef3f3;padding:4px 9px;border-radius:5px}.stamp,.ok{color:var(--green)}.bad{color:var(--red)}
+main{padding-top:32px;padding-bottom:50px}.eyebrow{font:bold 11px ui-monospace,monospace;letter-spacing:2px;color:var(--green)}
+h1{margin:6px 0 7px;line-height:1.25;font-size:clamp(27px,3.1vw,40px);letter-spacing:-1px}
+p{margin:5px 0 10px}h2{font-size:18px;margin:0}h3{font-size:16px;margin:0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,253px),1fr))}
+#metrics{margin:21px 0 23px}article,.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+#metrics article{padding:15px 18px}.metric{font-size:32px;font-weight:680;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.meter{background:#e2ebe6;margin:9px 0 7px;border-radius:3px;height:5px}.meter i{height:100%;display:block;background:#14785e;border-radius:3px}
+.tools{gap:8px;justify-content:start;margin-bottom:12px}select,button,input{font:inherit;color:var(--ink);padding:8px 11px;border-radius:7px;background:white;border:1px solid #b6c9c7;max-width:100%}
+input{flex:1;min-width:140px}button{cursor:pointer;font-weight:550}button:hover{border-color:var(--green);color:var(--green)}button.strong{color:white;background:var(--ink)}button:disabled{opacity:.5}
+button[aria-pressed=true]{background:#e0f1eb;border-color:#5ea495;color:#035542} .dark{background:var(--ink);color:white;padding:19px 22px;border-radius:12px;margin-bottom:14px}
+.dark small{color:#c2ddda}.dark h2{margin:4px 0}.dark .tag{background:#2a4953;color:#d9f7ef}
+.card{display:flex;flex-direction:column;min-width:0}.card h3{font-size:17px}.verdict{padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px}
+.verdict.ok{background:#e2f5ec}.verdict.bad{background:#fff0e6}.timeline{margin:15px 0;padding:0;list-style:none;flex:auto}
+.timeline li{position:relative;padding:4px 0 8px 26px;border-left:1px solid var(--line);margin-left:9px;min-height:48px;overflow-wrap:anywhere}
+.timeline li:last-child{border-left-color:transparent}.n{left:-11px;top:4px;background:#eef4f4;border:1px solid #d5dfdd;border-radius:30px;text-align:center;width:23px;height:23px;position:absolute;font-size:12px}
+.timeline .desc{display:block;color:var(--muted);font-size:12px} .reply{background:#f4f7f6;padding:11px 13px;border-radius:8px;min-height:64px;font-size:14px}
+.state{border-top:1px solid var(--line);margin-top:15px;padding-top:12px}.state code{font-weight:bold}
+.caption{font-size:14px;color:var(--muted);margin:18px 0 6px}.checks{display:flex;gap:7px;flex-wrap:wrap;font-size:12px;margin-top:9px}
+#chat{margin:22px 0}#output{white-space:pre-line;max-height:320px;overflow:auto;padding:10px;background:#f0f6f4;border-radius:6px;overflow-wrap:anywhere}
+footer{font-size:13px;color:var(--muted);padding-top:14px;margin-top:16px;border-top:1px solid #c8d6d2}
+#caption{margin:12px 0}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ca811d}
+@media(max-width:670px){main{padding-top:21px}.grid{gap:9px}#metrics{grid-template-columns:1fr}.meter{display:none}.metric{font-size:24px}.timeline{margin:10px 0}.tools{align-items:stretch}.bar{padding-block:10px}}
+</style></head><body>
+<header><div class="bar"><b class="brand"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7 5l10 5"/></svg>ParcelProof</b>
+<div class="row"><small>本地模拟 · 合成数据</small><span class="tag" id="planner"></span></div></div></header>
+<main><div class="eyebrow">RETURN OPERATIONS &nbsp; / &nbsp; REPLAY</div>
+<h1>一次退货，到底建了几张单？</h1>
+<p class="hint">同一个请求，在独立订单库里运行不同策略。先看回复，再对照工具回执与数据库。</p>
+<section id="metrics" class="grid" aria-label="全部评测结果"></section>
+<div class="tools"><select id="pick" aria-label="场景"></select><select id="phrase" aria-label="用户说法"><option value="0">英文原句</option><option value="1">英文改写</option><option value="2">中文说法</option></select><button id="prev">上一例</button><button id="next">下一例</button><button id="fail">下一处失败</button></div>
+<div class="dark" id="question" aria-live="polite"></div>
+<section id="cards" class="grid" aria-label="工具调用轨迹"></section>
+<p id="caption" class="caption"></p>
+<section id="chat" class="panel" hidden>
+<div class="row"><h2>在当前场景试一次</h2><button id="reset">重置会话</button></div>
+<p class="hint">本地单用户演示，使用回查策略。每次切场景请重置会话，仅用虚构信息。输入“帮我退货”后点击确认，再试“查询之前的退货单号”。</p>
+<form class="tools" id="form"><input id="message" aria-label="你的请求" required maxlength="240" value="帮我退货"><button class="strong">发送</button><button id="confirm" type="button" hidden>确认创建退货单</button></form><div id="output" aria-live="polite"></div>
+</section>
+<footer>通过需要同时满足意图、回复、数据库终态、回执证据和操作权限。每种策略使用同一批场景，三种问法共享业务设置。顶部统计涵盖全部用例，与当前选择无关。仅演示合成订单，无真实交易。</footer>
+</main>
+<script>
+"use strict";
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id), nodes=(tag,txt,cls="")=>{const n=document.createElement(tag);n.textContent=txt;n.className=cls;return n};
+const strategies=[...new Set(DATA.rows.map(r=>r.strategy))], names={blind:"直接重试",stable:"复用操作标识",verify:"超时回查",advised:"模型选择恢复动作"};
+const situations={"lost-reply":"写入成功，回执丢失","lost-twice":"连续丢失回执","lost-before":"写入前超时","stale-read":"回查读到旧状态","invisible":"回执和回查持续失效","offline":"服务离线","ordinary":"正常申请","no-consent":"缺少确认","day-14":"期限最后一天","day-15":"刚过期限","final-sale":"不可退商品","in-transit":"商品在途","wrong-owner":"订单不属于当前用户","resubmission":"已提交过","policy":"仅咨询","late-policy":"超期咨询","track":"查询进度","no-record":"尚无回执","unrelated":"其他请求","read-outage":"无法读取记录"};
+const explanations={"lost-reply":"第一次调用已经提交。换一个操作标识重试会重复建单，即使最后的回复看起来完全正确。","lost-before":"第一次请求没写入数据库。直接放弃会漏单，查不到回执时仍需有界重试。","lost-twice":"稳定标识可以防重，却不能保证收到回执。回查可为回复补充证据。","stale-read":"第一次回查读到旧状态，稳定标识阻止了重复写入。","invisible":"写入已发生，但所有可用证据都缺失。转人工是保守选择，仍按未完整解决计分。","no-consent":"意图识别只决定要做什么。提交还需要可信界面的明确确认。"};
+const cases=[...new Set(DATA.rows.map(r=>r.id.split(".")[0]))];
+for(const c of cases)$("pick").add(new Option(situations[c]||c,c));
+$("pick").value="lost-reply";
+$("planner").textContent="planner / "+DATA.planner;
+for(const s of strategies){
+ const a=DATA.rows.filter(r=>r.strategy===s), p=a.filter(r=>r.grade.passed).length;
+ const card=nodes("article",""),line=nodes("div","","row"),meter=nodes("div","","meter"),fill=nodes("i","");
+ line.append(nodes("h3",names[s]),nodes("span",p+" / "+a.length,"metric"));
+ fill.style.width=(p/a.length*100)+"%";meter.append(fill);
+ const d=a.filter(r=>r.grade.duplicate).length, q=a.filter(r=>r.grade.reply_ok&&!r.grade.state_ok).length;
+ card.append(line,meter,nodes("small","完整通过 "+(100*p/a.length).toFixed(1)+"%  ·  重复 "+d+"  ·  回复正确但状态错误 "+q));
+ $("metrics").append(card);
+}
+const caseID=()=>$("pick").value+"."+$("phrase").value;
+function draw(){
+ const name=$("pick").value,rows=DATA.rows.filter(r=>r.id===caseID()),r=rows[0];
+ const q=$("question"); q.replaceChildren();
+ const line=nodes("div","","row");line.append(nodes("small",situations[name]),nodes("span",r.id,"tag"));q.append(line,nodes("h2",r.message),nodes("small",(r.confirmed?"已确认":"未授权写入")+"  ·  期望结果 "+r.expected.outcome+"  ·  应新增 "+r.expected.delta+" 张退货单"));
+ const area=$("cards");area.replaceChildren();
+ for(const x of rows){
+  const card=nodes("article","","card"),head=nodes("div","","row"),pass=x.grade.passed;
+  head.append(nodes("h3",names[x.strategy]),nodes("span",pass?"通过":"未通过","verdict "+(pass?"ok":"bad")));
+  card.append(head,nodes("small","意图 "+x.reply.intent+"  ·  工具调用 "+x.events.length+" 次"));
+  const list=nodes("ol","","timeline");
+  x.events.forEach((e,i)=>{
+   const li=nodes("li",""),k=e.key?" · "+e.key.replace("rma:guest:O17:line1","K"):"";
+   li.append(nodes("span",i+1,"n"),nodes("code",e.tool),nodes("div",e.state+(e.receipt?" "+e.receipt:"")+k,e.state==="timeout"?"bad mono":"desc mono"));list.append(li);
+  });
+  if(!x.events.length)list.append(nodes("small","没有工具调用"));
+  const st=nodes("div","","state row");
+  st.append(nodes("b","订单库 "+x.before.length+" → "+x.after.length,x.grade.state_ok?"ok":"bad"),nodes("code",x.after.map(row=>row.id).join(" · ")||"∅"));
+  const checks=nodes("div","","checks");
+  for(const [key,label] of Object.entries({route_ok:"意图",reply_ok:"回复",state_ok:"终态",receipt_ok:"回执",policy_ok:"权限"})){
+    checks.append(nodes("span",label+(x.grade[key]?" ✓":" ×"),x.grade[key]?"ok":"bad"));
+  }
+  card.append(list,nodes("div",x.reply.text,"reply"),st,checks);area.append(card);
+ }
+ $("caption").textContent=explanations[name]||"对照预期结果、写入前后的行数和实际工具回执，检查是否发生了多余操作。";
+ if(DATA.live)send({case:caseID()});
+}
+function step(d,fail=false){
+ const n=cases.length,sel=$("pick");
+ for(let i=0;i<n;i++){
+  sel.selectedIndex=(sel.selectedIndex+d+n)%n;
+  if(!fail||DATA.rows.some(r=>r.id===caseID()&&!r.grade.passed))break;
+ }
+ draw();
+}
+$("pick").onchange=$("phrase").onchange=draw;
+$("next").onclick=()=>step(1);$("prev").onclick=()=>step(-1);$("fail").onclick=()=>step(1,true);
+let pending=Promise.resolve();
+function send(obj){
+ pending=pending.then(async()=>{
+  const box=$("output");
+  if(obj.case)box.textContent="";
+  const res=await fetch("/turn",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(obj)});
+  const ans=await res.json();if(!res.ok)throw Error(ans.error);
+  if(!obj.case)box.append(nodes("b",obj.text||"确认创建退货单"),nodes("br",""));
+  box.append(nodes("p",ans.message),nodes("small",ans.events.map(e=>e.tool+" → "+e.state).join("  /  ")+"  ·  记录 "+ans.rows.length),nodes("br",""));
+  box.scrollTop=box.scrollHeight;$("confirm").hidden=ans.outcome!=="ask";
+ }).catch(()=>{$("output").textContent="请求未完成，请重置会话后重试。";$("confirm").hidden=true;});
+}
+if(DATA.live){
+ $("chat").hidden=false;
+ $("reset").onclick=()=>send({case:caseID()});
+ $("confirm").onclick=()=>send({confirm:true});
+ $("form").onsubmit=e=>{e.preventDefault();send({text:$("message").value});$("message").value="";};
+}
+draw();
+</script></body></html>

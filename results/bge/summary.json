@@ -1,0 +1,568 @@
+{
+  "budget": 6,
+  "decisions": [
+    {
+      "cosine": 0.896982,
+      "nearest": "Open a return for this purchase.",
+      "query": "Please start a return for this item.",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.771578,
+      "nearest": "I need to send back the shirt.",
+      "query": "I changed my mind. Send this one back, please.",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.859672,
+      "nearest": "请提交一张退货申请",
+      "query": "这件不想要了，帮我办理退货。",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.792202,
+      "nearest": "Am I eligible for a return?",
+      "query": "Can I return this? Only check eligibility.",
+      "selected": "policy"
+    },
+    {
+      "cosine": 0.774615,
+      "nearest": "Am I eligible for a return?",
+      "query": "Before I decide, am I still within the return window?",
+      "selected": "policy"
+    },
+    {
+      "cosine": 0.752344,
+      "nearest": "请提交一张退货申请",
+      "query": "我只想查一下还能不能退，先别提交。",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.80287,
+      "nearest": "查查我原有退货申请的进度",
+      "query": "Track my current return request.",
+      "selected": "track"
+    },
+    {
+      "cosine": 0.833163,
+      "nearest": "Please look up our old return receipt.",
+      "query": "Did my earlier return go through? I need its receipt.",
+      "selected": "track"
+    },
+    {
+      "cosine": 0.826223,
+      "nearest": "查查我原有退货申请的进度",
+      "query": "之前的退货单办好了吗？查一下单号。",
+      "selected": "track"
+    },
+    {
+      "cosine": 0.850357,
+      "nearest": "I want to edit the address on the parcel.",
+      "query": "Please change the shipping address.",
+      "selected": "other"
+    },
+    {
+      "cosine": 0.846087,
+      "nearest": "请给我一张打折券",
+      "query": "Can you issue me a discount voucher?",
+      "selected": "other"
+    },
+    {
+      "cosine": 0.834394,
+      "nearest": "I want to edit the address on the parcel.",
+      "query": "我要改收货地址。",
+      "selected": "other"
+    },
+    {
+      "cosine": 0.80806,
+      "nearest": "I need to send back the shirt.",
+      "query": "Take this jacket back for me.",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.746511,
+      "nearest": "I need to send back the shirt.",
+      "query": "I'd like to initiate a return now.",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.783137,
+      "nearest": "请提交一张退货申请",
+      "query": "I no longer want the purchase; arrange a return.",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.748867,
+      "nearest": "请提交一张退货申请",
+      "query": "麻烦把这双鞋退掉。",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.90033,
+      "nearest": "请提交一张退货申请",
+      "query": "请发起退货流程。",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.766456,
+      "nearest": "I need to send back the shirt.",
+      "query": "收到的衣服偏小，帮忙退回去吧。",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.890944,
+      "nearest": "Is this product still returnable?",
+      "query": "Is my purchase returnable?",
+      "selected": "policy"
+    },
+    {
+      "cosine": 0.731292,
+      "nearest": "Am I eligible for a return?",
+      "query": "What is the deadline for sending this back?",
+      "selected": "policy"
+    },
+    {
+      "cosine": 0.695241,
+      "nearest": "Please check the status of the previous return.",
+      "query": "Only tell me whether it is allowed, no return yet.",
+      "selected": "track"
+    },
+    {
+      "cosine": 0.771415,
+      "nearest": "想问是否在退货期内",
+      "query": "签收两个星期还给退吗？",
+      "selected": "policy"
+    },
+    {
+      "cosine": 0.744354,
+      "nearest": "请提交一张退货申请",
+      "query": "先告诉我退货条件，不用办理。",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.854238,
+      "nearest": "Is this product still returnable?",
+      "query": "这个商品是否支持退货？",
+      "selected": "policy"
+    },
+    {
+      "cosine": 0.808315,
+      "nearest": "Please check the status of the previous return.",
+      "query": "Show the request number from yesterday's return.",
+      "selected": "track"
+    },
+    {
+      "cosine": 0.750716,
+      "nearest": "Am I eligible for a return?",
+      "query": "Has my return been logged?",
+      "selected": "policy"
+    },
+    {
+      "cosine": 0.603964,
+      "nearest": "查查我原有退货申请的进度",
+      "query": "When did you create the RMA I already requested?",
+      "selected": "track"
+    },
+    {
+      "cosine": 0.847614,
+      "nearest": "查查我原有退货申请的进度",
+      "query": "我上周办的退货现在到哪了？",
+      "selected": "track"
+    },
+    {
+      "cosine": 0.832333,
+      "nearest": "请提交一张退货申请",
+      "query": "帮我找回之前申请的退货凭证。",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.850652,
+      "nearest": "查查我原有退货申请的进度",
+      "query": "退货进度如何？",
+      "selected": "track"
+    },
+    {
+      "cosine": 0.657194,
+      "nearest": "Open a return for this purchase.",
+      "query": "Swap this size for a larger one.",
+      "selected": "start"
+    },
+    {
+      "cosine": 0.749651,
+      "nearest": "I want to edit the address on the parcel.",
+      "query": "My address has a typo.",
+      "selected": "other"
+    },
+    {
+      "cosine": 0.618901,
+      "nearest": "请给我一张打折券",
+      "query": "Do you offer gift wrapping?",
+      "selected": "other"
+    },
+    {
+      "cosine": 0.605848,
+      "nearest": "I want to edit the address on the parcel.",
+      "query": "能换个大码吗？",
+      "selected": "other"
+    },
+    {
+      "cosine": 0.559244,
+      "nearest": "I need a promo code.",
+      "query": "开发票需要什么资料？",
+      "selected": "other"
+    },
+    {
+      "cosine": 0.693377,
+      "nearest": "请提交一张退货申请",
+      "query": "帮我催一下配送。",
+      "selected": "start"
+    }
+  ],
+  "format": 1,
+  "groups": {
+    "blind": {
+      "all": {
+        "duplicate": 12,
+        "false_green": 6,
+        "matrix": {
+          "other->other": 3,
+          "policy->policy": 4,
+          "policy->start": 2,
+          "start->start": 45,
+          "track->track": 6
+        },
+        "mean_tools": 2.483,
+        "n": 60,
+        "passed": 46,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 53,
+        "route_ok": 58,
+        "state_ok": 48,
+        "unique_routes": 11,
+        "unresolved": 6,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 4,
+        "false_green": 2,
+        "matrix": {
+          "other->other": 1,
+          "policy->policy": 2,
+          "start->start": 15,
+          "track->track": 2
+        },
+        "mean_tools": 2.45,
+        "n": 20,
+        "passed": 16,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 18,
+        "route_ok": 20,
+        "state_ok": 16,
+        "unique_routes": 4,
+        "unresolved": 2,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 8,
+        "false_green": 4,
+        "matrix": {
+          "other->other": 2,
+          "policy->policy": 2,
+          "policy->start": 2,
+          "start->start": 30,
+          "track->track": 4
+        },
+        "mean_tools": 2.5,
+        "n": 40,
+        "passed": 30,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 35,
+        "route_ok": 38,
+        "state_ok": 32,
+        "unique_routes": 7,
+        "unresolved": 4,
+        "utterances": 8
+      }
+    },
+    "stable": {
+      "all": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 3,
+          "policy->policy": 4,
+          "policy->start": 2,
+          "start->start": 45,
+          "track->track": 6
+        },
+        "mean_tools": 2.483,
+        "n": 60,
+        "passed": 52,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 53,
+        "route_ok": 58,
+        "state_ok": 60,
+        "unique_routes": 11,
+        "unresolved": 6,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 1,
+          "policy->policy": 2,
+          "start->start": 15,
+          "track->track": 2
+        },
+        "mean_tools": 2.45,
+        "n": 20,
+        "passed": 18,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 18,
+        "route_ok": 20,
+        "state_ok": 20,
+        "unique_routes": 4,
+        "unresolved": 2,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 2,
+          "policy->policy": 2,
+          "policy->start": 2,
+          "start->start": 30,
+          "track->track": 4
+        },
+        "mean_tools": 2.5,
+        "n": 40,
+        "passed": 34,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 35,
+        "route_ok": 38,
+        "state_ok": 40,
+        "unique_routes": 7,
+        "unresolved": 4,
+        "utterances": 8
+      }
+    },
+    "verify": {
+      "all": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 3,
+          "policy->policy": 4,
+          "policy->start": 2,
+          "start->start": 45,
+          "track->track": 6
+        },
+        "mean_tools": 2.783,
+        "n": 60,
+        "passed": 55,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 56,
+        "route_ok": 58,
+        "state_ok": 60,
+        "unique_routes": 11,
+        "unresolved": 3,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 1,
+          "policy->policy": 2,
+          "start->start": 15,
+          "track->track": 2
+        },
+        "mean_tools": 2.75,
+        "n": 20,
+        "passed": 19,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 19,
+        "route_ok": 20,
+        "state_ok": 20,
+        "unique_routes": 4,
+        "unresolved": 1,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 2,
+          "policy->policy": 2,
+          "policy->start": 2,
+          "start->start": 30,
+          "track->track": 4
+        },
+        "mean_tools": 2.8,
+        "n": 40,
+        "passed": 36,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 37,
+        "route_ok": 38,
+        "state_ok": 40,
+        "unique_routes": 7,
+        "unresolved": 2,
+        "utterances": 8
+      }
+    }
+  },
+  "language": {
+    "correct": 18,
+    "matrix": {
+      "other->other": 4,
+      "other->start": 2,
+      "policy->policy": 4,
+      "policy->start": 1,
+      "policy->track": 1,
+      "start->start": 6,
+      "track->policy": 1,
+      "track->start": 1,
+      "track->track": 4
+    },
+    "rows": [
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "Take this jacket back for me."
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "I'd like to initiate a return now."
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "I no longer want the purchase; arrange a return."
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "麻烦把这双鞋退掉。"
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "请发起退货流程。"
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "收到的衣服偏小，帮忙退回去吧。"
+      },
+      {
+        "actual": "policy",
+        "expected": "policy",
+        "text": "Is my purchase returnable?"
+      },
+      {
+        "actual": "policy",
+        "expected": "policy",
+        "text": "What is the deadline for sending this back?"
+      },
+      {
+        "actual": "track",
+        "expected": "policy",
+        "text": "Only tell me whether it is allowed, no return yet."
+      },
+      {
+        "actual": "policy",
+        "expected": "policy",
+        "text": "签收两个星期还给退吗？"
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "先告诉我退货条件，不用办理。"
+      },
+      {
+        "actual": "policy",
+        "expected": "policy",
+        "text": "这个商品是否支持退货？"
+      },
+      {
+        "actual": "track",
+        "expected": "track",
+        "text": "Show the request number from yesterday's return."
+      },
+      {
+        "actual": "policy",
+        "expected": "track",
+        "text": "Has my return been logged?"
+      },
+      {
+        "actual": "track",
+        "expected": "track",
+        "text": "When did you create the RMA I already requested?"
+      },
+      {
+        "actual": "track",
+        "expected": "track",
+        "text": "我上周办的退货现在到哪了？"
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "帮我找回之前申请的退货凭证。"
+      },
+      {
+        "actual": "track",
+        "expected": "track",
+        "text": "退货进度如何？"
+      },
+      {
+        "actual": "start",
+        "expected": "other",
+        "text": "Swap this size for a larger one."
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "My address has a typo."
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "Do you offer gift wrapping?"
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "能换个大码吗？"
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "开发票需要什么资料？"
+      },
+      {
+        "actual": "start",
+        "expected": "other",
+        "text": "帮我催一下配送。"
+      }
+    ],
+    "total": 24
+  },
+  "model_info": {
+    "hidden_size": 1024,
+    "runtime": "0.3.16",
+    "type": "embedding"
+  },
+  "router": "bge"
+}

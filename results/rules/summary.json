@@ -1,0 +1,339 @@
+{
+  "budget": 6,
+  "decisions": [],
+  "format": 1,
+  "groups": {
+    "blind": {
+      "all": {
+        "duplicate": 12,
+        "false_green": 6,
+        "matrix": {
+          "other->other": 3,
+          "policy->policy": 6,
+          "start->start": 45,
+          "track->track": 6
+        },
+        "mean_tools": 2.45,
+        "n": 60,
+        "passed": 48,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 54,
+        "route_ok": 60,
+        "state_ok": 48,
+        "unique_routes": 12,
+        "unresolved": 6,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 4,
+        "false_green": 2,
+        "matrix": {
+          "other->other": 1,
+          "policy->policy": 2,
+          "start->start": 15,
+          "track->track": 2
+        },
+        "mean_tools": 2.45,
+        "n": 20,
+        "passed": 16,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 18,
+        "route_ok": 20,
+        "state_ok": 16,
+        "unique_routes": 4,
+        "unresolved": 2,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 8,
+        "false_green": 4,
+        "matrix": {
+          "other->other": 2,
+          "policy->policy": 4,
+          "start->start": 30,
+          "track->track": 4
+        },
+        "mean_tools": 2.45,
+        "n": 40,
+        "passed": 32,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 36,
+        "route_ok": 40,
+        "state_ok": 32,
+        "unique_routes": 8,
+        "unresolved": 4,
+        "utterances": 8
+      }
+    },
+    "stable": {
+      "all": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 3,
+          "policy->policy": 6,
+          "start->start": 45,
+          "track->track": 6
+        },
+        "mean_tools": 2.45,
+        "n": 60,
+        "passed": 54,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 54,
+        "route_ok": 60,
+        "state_ok": 60,
+        "unique_routes": 12,
+        "unresolved": 6,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 1,
+          "policy->policy": 2,
+          "start->start": 15,
+          "track->track": 2
+        },
+        "mean_tools": 2.45,
+        "n": 20,
+        "passed": 18,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 18,
+        "route_ok": 20,
+        "state_ok": 20,
+        "unique_routes": 4,
+        "unresolved": 2,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 2,
+          "policy->policy": 4,
+          "start->start": 30,
+          "track->track": 4
+        },
+        "mean_tools": 2.45,
+        "n": 40,
+        "passed": 36,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 36,
+        "route_ok": 40,
+        "state_ok": 40,
+        "unique_routes": 8,
+        "unresolved": 4,
+        "utterances": 8
+      }
+    },
+    "verify": {
+      "all": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 3,
+          "policy->policy": 6,
+          "start->start": 45,
+          "track->track": 6
+        },
+        "mean_tools": 2.75,
+        "n": 60,
+        "passed": 57,
+        "policy_ok": 60,
+        "receipt_ok": 60,
+        "reply_ok": 57,
+        "route_ok": 60,
+        "state_ok": 60,
+        "unique_routes": 12,
+        "unresolved": 3,
+        "utterances": 12
+      },
+      "dev": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 1,
+          "policy->policy": 2,
+          "start->start": 15,
+          "track->track": 2
+        },
+        "mean_tools": 2.75,
+        "n": 20,
+        "passed": 19,
+        "policy_ok": 20,
+        "receipt_ok": 20,
+        "reply_ok": 19,
+        "route_ok": 20,
+        "state_ok": 20,
+        "unique_routes": 4,
+        "unresolved": 1,
+        "utterances": 4
+      },
+      "variants": {
+        "duplicate": 0,
+        "false_green": 0,
+        "matrix": {
+          "other->other": 2,
+          "policy->policy": 4,
+          "start->start": 30,
+          "track->track": 4
+        },
+        "mean_tools": 2.75,
+        "n": 40,
+        "passed": 38,
+        "policy_ok": 40,
+        "receipt_ok": 40,
+        "reply_ok": 38,
+        "route_ok": 40,
+        "state_ok": 40,
+        "unique_routes": 8,
+        "unresolved": 2,
+        "utterances": 8
+      }
+    }
+  },
+  "language": {
+    "correct": 13,
+    "matrix": {
+      "other->other": 6,
+      "policy->other": 3,
+      "policy->start": 3,
+      "start->other": 1,
+      "start->start": 5,
+      "track->other": 1,
+      "track->start": 3,
+      "track->track": 2
+    },
+    "rows": [
+      {
+        "actual": "other",
+        "expected": "start",
+        "text": "Take this jacket back for me."
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "I'd like to initiate a return now."
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "I no longer want the purchase; arrange a return."
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "麻烦把这双鞋退掉。"
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "请发起退货流程。"
+      },
+      {
+        "actual": "start",
+        "expected": "start",
+        "text": "收到的衣服偏小，帮忙退回去吧。"
+      },
+      {
+        "actual": "other",
+        "expected": "policy",
+        "text": "Is my purchase returnable?"
+      },
+      {
+        "actual": "other",
+        "expected": "policy",
+        "text": "What is the deadline for sending this back?"
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "Only tell me whether it is allowed, no return yet."
+      },
+      {
+        "actual": "other",
+        "expected": "policy",
+        "text": "签收两个星期还给退吗？"
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "先告诉我退货条件，不用办理。"
+      },
+      {
+        "actual": "start",
+        "expected": "policy",
+        "text": "这个商品是否支持退货？"
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "Show the request number from yesterday's return."
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "Has my return been logged?"
+      },
+      {
+        "actual": "other",
+        "expected": "track",
+        "text": "When did you create the RMA I already requested?"
+      },
+      {
+        "actual": "start",
+        "expected": "track",
+        "text": "我上周办的退货现在到哪了？"
+      },
+      {
+        "actual": "track",
+        "expected": "track",
+        "text": "帮我找回之前申请的退货凭证。"
+      },
+      {
+        "actual": "track",
+        "expected": "track",
+        "text": "退货进度如何？"
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "Swap this size for a larger one."
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "My address has a typo."
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "Do you offer gift wrapping?"
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "能换个大码吗？"
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "开发票需要什么资料？"
+      },
+      {
+        "actual": "other",
+        "expected": "other",
+        "text": "帮我催一下配送。"
+      }
+    ],
+    "total": 24
+  },
+  "router": "rules"
+}

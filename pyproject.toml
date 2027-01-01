@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parcelproof"
+version = "0.1.0"
+description = "A synthetic returns agent with fault injection and state-based evaluation"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.16,<2"]
+dense = ["llama-cpp-python==0.3.16"]
+local = ["mlx-lm==0.32.2; platform_system=='Darwin' and platform_machine=='arm64'"]
+
+[project.scripts]
+parcelproof = "parcelproof.__main__:main"
+
+[tool.setuptools]
+packages = ["parcelproof"]
+
+[tool.setuptools.package-data]
+parcelproof = ["*.html"]
+
+[tool.ruff]
+line-length = 100
